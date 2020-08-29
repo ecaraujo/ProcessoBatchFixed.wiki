@@ -1,0 +1,2 @@
+Nesse projeto eu tento de forma simples, exemplificar como efetuar a leitura de um arquivo e a gravação de um arquivo de saída utilizando o Spring Batch.
+Estou no processo de aprendizagem do framework, mas esta sendo um ótimo inicio.
